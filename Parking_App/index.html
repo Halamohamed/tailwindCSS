@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Parking App</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+<!-- Header -->
+<header class="fixed top-0 left-0 w-full bg-slate-700 shadow-md z-50">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+
+        <!-- Logo -->
+        <div class="flex items-center gap-2">
+            <div class="w-9 h-9 bg-slate-600 rounded-lg flex items-center justify-center">
+                <!-- Calendar Icon -->
+                <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <rect x="3" y="5" width="18" height="16" rx="2" />
+                    <line x1="3" y1="9" x2="21" y2="9" />
+                </svg>
+            </div>
+            <span class="text-white font-semibold text-lg">Parking App</span>
+        </div>
+
+        <!-- Actions -->
+        <div class="flex items-center gap-4">
+            <button class="bg-green-600 hover:bg-green-700 text-white px-5 py-2 rounded-full transition shadow-sm">
+                Get Started
+            </button>
+        </div>
+
+    </div>
+</header>
+<main class="pt-24">
+
+    <!-- Hero Section -->
+    <section class="bg-gradient-to-b from-white to-slate-50 pt-32 pb-20 px-6">
+        <div class="max-w-3xl mx-auto text-center space-y-6">
+
+            <!-- Badge -->
+            <div class="inline-block px-4 py-1 rounded-full bg-green-50 text-green-600 text-sm font-medium">
+                Smart Parking System
+            </div>
+
+            <!-- Headline -->
+            <h1 class="text-5xl md:text-6xl font-bold text-slate-700 leading-tight">
+                Welcome to Parking App
+            </h1>
+
+            <!-- Paragraph -->
+            <p class="text-slate-600 text-lg">
+                Easily reserve parking spots, manage availability, and streamline your parking experience with our modern platform.
+            </p>
+
+            <!-- CTA Buttons -->
+            <div class="flex flex-col sm:flex-row justify-center gap-4 pt-4">
+                <button class="bg-green-700 hover:bg-red-700 text-white px-8 py-3 rounded-xl shadow-md hover:shadow-lg transform hover:scale-105 transition">
+                    Reserv
+                </button>
+                <button class="border border-slate-200 text-slate-700 px-8 py-3 rounded-xl hover:bg-slate-100 shadow-sm hover:shadow-md transform hover:scale-105 transition">
+                    Browse spots
+                </button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Featured Parking -->
+    <section class="bg-slate-50 py-20 px-6">
+        <div class="max-w-7xl mx-auto">
+
+            <!-- Header Row -->
+            <div class="flex items-center justify-between mb-10">
+                <div>
+                    <p class="text-sm text-slate-500 mb-1">Available Spots</p>
+                    <h2 class="text-3xl font-semibold text-slate-700">Parking reservation</h2>
+                </div>
+                <a href="#" class="text-slate-600 hover:text-slate-900 transition">
+                    View All Spots →
+                </a>
+            </div>
+
+            <!-- Grid -->
+            <div class="grid md:grid-cols-3 gap-8">
+
+                <!-- Card -->
+                <article class="bg-white border border-slate-200 rounded-xl shadow-sm hover:shadow-lg transform hover:scale-[1.02] transition p-4 space-y-4">
+
+                    <div class="w-full h-40 bg-slate-200 rounded-lg flex items-center justify-center">
+                        <svg class="w-10 h-10 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <rect x="3" y="3" width="18" height="18" rx="2"/>
+                        </svg>
+                    </div>
+
+                    <div class="text-sm text-slate-500">Date & Time</div>
+
+                    <div class="flex items-center text-sm text-slate-600 gap-2">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 21c-4-4-6-6.5-6-10a6 6 0 1 1 12 0c0 3.5-2 6-6 10z"/>
+                        </svg>
+                        Location Info
+                    </div>
+
+                    <button class="w-full bg-green-600 hover:bg-green-700 text-white py-2 rounded-lg transition">
+                        Reserve Spot
+                    </button>
+
+                </article>
+
+                <!-- Repeat Cards -->
+                <!-- Card 2 -->
+                <article class="bg-white border border-slate-200 rounded-xl shadow-sm hover:shadow-lg transform hover:scale-[1.02] transition p-4 space-y-4">
+                    <div class="w-full h-40 bg-slate-200 rounded-lg flex items-center justify-center">
+                        <svg class="w-10 h-10 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <rect x="3" y="3" width="18" height="18" rx="2"/>
+                        </svg>
+                    </div>
+                    <div class="text-sm text-slate-500">Date & Time</div>
+                    <div class="flex items-center text-sm text-slate-600 gap-2">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 21c-4-4-6-6.5-6-10a6 6 0 1 1 12 0c0 3.5-2 6-6 10z"/>
+                        </svg>
+                        Location Info
+                    </div>
+                    <button class="w-full bg-green-600 hover:bg-green-700 text-white py-2 rounded-lg transition">Reserve Spot</button>
+                </article>
+
+                <!-- Card 3 -->
+                <article class="bg-white border border-slate-200 rounded-xl shadow-sm hover:shadow-lg transform hover:scale-[1.02] transition p-4 space-y-4">
+                    <div class="w-full h-40 bg-slate-200 rounded-lg flex items-center justify-center">
+                        <svg class="w-10 h-10 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <rect x="3" y="3" width="18" height="18" rx="2"/>
+                        </svg>
+                    </div>
+                    <div class="text-sm text-slate-500">Date & Time</div>
+                    <div class="flex items-center text-sm text-slate-600 gap-2">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 21c-4-4-6-6.5-6-10a6 6 0 1 1 12 0c0 3.5-2 6-6 10z"/>
+                        </svg>
+                        Location Info
+                    </div>
+                    <button class="w-full bg-green-600 hover:bg-green-700 text-white py-2 rounded-lg transition">Reserve Spot</button>
+                </article>
+
+                <!-- Card 4 -->
+                <article class="bg-white border border-slate-200 rounded-xl shadow-sm hover:shadow-lg transform hover:scale-[1.02] transition p-4 space-y-4">
+                    <div class="w-full h-40 bg-slate-200 rounded-lg flex items-center justify-center">
+                        <svg class="w-10 h-10 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <rect x="3" y="3" width="18" height="18" rx="2"/>
+                        </svg>
+                    </div>
+                    <div class="text-sm text-slate-500">Date & Time</div>
+                    <div class="flex items-center text-sm text-slate-600 gap-2">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 21c-4-4-6-6.5-6-10a6 6 0 1 1 12 0c0 3.5-2 6-6 10z"/>
+                        </svg>
+                        Location Info
+                    </div>
+                    <button class="w-full bg-green-600 hover:bg-green-700 text-white py-2 rounded-lg transition">Reserve Spot</button>
+                </article>
+
+                <!-- Card 5 -->
+                <article class="bg-white border border-slate-200 rounded-xl shadow-sm hover:shadow-lg transform hover:scale-[1.02] transition p-4 space-y-4">
+                    <div class="w-full h-40 bg-slate-200 rounded-lg flex items-center justify-center">
+                        <svg class="w-10 h-10 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <rect x="3" y="3" width="18" height="18" rx="2"/>
+                        </svg>
+                    </div>
+                    <div class="text-sm text-slate-500">Date & Time</div>
+                    <div class="flex items-center text-sm text-slate-600 gap-2">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 21c-4-4-6-6.5-6-10a6 6 0 1 1 12 0c0 3.5-2 6-6 10z"/>
+                        </svg>
+                        Location Info
+                    </div>
+                    <button class="w-full bg-green-600 hover:bg-green-700 text-white py-2 rounded-lg transition">Reserve Spot</button>
+                </article>
+
+                <!-- Card 6 -->
+                <article class="bg-white border border-slate-200 rounded-xl shadow-sm hover:shadow-lg transform hover:scale-[1.02] transition p-4 space-y-4">
+                    <div class="w-full h-40 bg-slate-200 rounded-lg flex items-center justify-center">
+                        <svg class="w-10 h-10 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <rect x="3" y="3" width="18" height="18" rx="2"/>
+                        </svg>
+                    </div>
+                    <div class="text-sm text-slate-500">Date & Time</div>
+                    <div class="flex items-center text-sm text-slate-600 gap-2">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 21c-4-4-6-6.5-6-10a6 6 0 1 1 12 0c0 3.5-2 6-6 10z"/>
+                        </svg>
+                        Location Info
+                    </div>
+                    <button class="w-full bg-green-600 hover:bg-green-700 text-white py-2 rounded-lg transition">Reserve Spot</button>
+                </article>
+
+            </div>
+        </div>
+    </section>
+</main>
+
+<!-- Footer -->
+<footer class="bg-slate-700 text-slate-400 pt-16 pb-8 px-6">
+    <div class="max-w-7xl mx-auto">
+
+        <!-- Top Grid -->
+        <div class="grid md:grid-cols-4 gap-10 mb-12">
+
+            <!-- Left Column -->
+            <div class="space-y-5">
+                <div class="flex items-center gap-2">
+                    <div class="w-9 h-9 bg-slate-600 rounded-lg flex items-center justify-center">
+                        <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <rect x="3" y="5" width="18" height="16" rx="2"/>
+                            <line x1="3" y1="9" x2="21" y2="9"/>
+                        </svg>
+                    </div>
+                    <span class="text-white font-semibold text-lg">Parking App</span>
+                </div>
+
+                <p class="text-sm text-slate-400">
+                    Smart parking management system to reserve spots, track availability, and optimize your parking experience.
+                </p>
+
+                <!-- Social Icons -->
+                <div class="flex gap-3">
+                    <a href="#" class="w-9 h-9 flex items-center justify-center bg-slate-600 rounded-lg hover:bg-slate-500 transition">
+                        <svg class="w-4 h-4 text-slate-300 hover:text-green-500 transition" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M22 12a10 10 0 1 0-11.6 9.9v-7H8v-3h2.4V9.5c0-2.4 1.4-3.8 3.6-3.8 1 0 2 .2 2 .2v2.2h-1.1c-1.1 0-1.5.7-1.5 1.4V12H16l-.4 3h-2.2v7A10 10 0 0 0 22 12"/>
+                        </svg>
+                    </a>
+                    <a href="#" class="w-9 h-9 flex items-center justify-center bg-slate-600 rounded-lg hover:bg-slate-500 transition">
+                        <svg class="w-4 h-4 text-slate-300 hover:text-green-500 transition" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M22 5.8a8.4 8.4 0 0 1-2.4.7 4.2 4.2 0 0 0 1.8-2.3 8.4 8.4 0 0 1-2.7 1A4.2 4.2 0 0 0 12 8.4a11.9 11.9 0 0 1-8.7-4.4 4.2 4.2 0 0 0 1.3 5.6A4.1 4.1 0 0 1 2.8 9v.1a4.2 4.2 0 0 0 3.3 4.1 4.2 4.2 0 0 1-1.9.1 4.2 4.2 0 0 0 3.9 2.9A8.5 8.5 0 0 1 2 18.6 11.9 11.9 0 0 0 8.4 20c7.7 0 11.9-6.4 11.9-11.9v-.5A8.5 8.5 0 0 0 22 5.8"/>
+                        </svg>
+                    </a>
+                    <a href="#" class="w-9 h-9 flex items-center justify-center bg-slate-600 rounded-lg hover:bg-slate-500 transition">
+                        <svg class="w-4 h-4 text-slate-300 hover:text-green-500 transition" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M19 0H5C2.2 0 0 2.2 0 5v14c0 2.8 2.2 5 5 5h14c2.8 0 5-2.2 5-5V5c0-2.8-2.2-5-5-5zM7.1 20H3.6V9h3.5v11zM5.3 7.6c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2zM20.4 20h-3.5v-5.6c0-1.3 0-3-1.8-3s-2 1.4-2 2.9V20H9.6V9h3.3v1.5h.1c.5-.9 1.6-1.8 3.2-1.8 3.4 0 4 2.2 4 5.1V20z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Quick Links -->
+            <div>
+                <h3 class="text-white font-semibold mb-4">Quick Links</h3>
+                <ul class="space-y-2 text-sm">
+                    <li><a href="#" class="hover:text-green-500 transition">Home</a></li>
+                    <li><a href="#" class="hover:text-green-500 transition">About</a></li>
+                    <li><a href="#" class="hover:text-green-500 transition">Features</a></li>
+                    <li><a href="#" class="hover:text-green-500 transition">Contact</a></li>
+                </ul>
+            </div>
+
+            <!-- Resources -->
+            <div>
+                <h3 class="text-white font-semibold mb-4">Resources</h3>
+                <ul class="space-y-2 text-sm">
+                    <li><a href="#" class="hover:text-green-500 transition">Documentation</a></li>
+                    <li><a href="#" class="hover:text-green-500 transition">Help Center</a></li>
+                    <li><a href="#" class="hover:text-green-500 transition">Privacy Policy</a></li>
+                    <li><a href="#" class="hover:text-green-500 transition">Terms of Service</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact -->
+            <div>
+                <h3 class="text-white font-semibold mb-4">Contact</h3>
+                <ul class="space-y-2 text-sm">
+                    <li><a href="#" class="hover:text-green-500 transition">support@parkingapp.com</a></li>
+                    <li><a href="#" class="hover:text-green-500 transition">+46 123 456 789</a></li>
+                </ul>
+            </div>
+
+        </div>
+
+        <!-- Bottom Row -->
+        <div class="border-t border-slate-800 pt-6 flex flex-col md:flex-row items-center justify-between gap-4 text-sm">
+            <p>© 2026 Parking App. All rights reserved.</p>
+
+            <div class="flex gap-6">
+                <a href="#" class="hover:text-green-500 transition">Privacy</a>
+                <a href="#" class="hover:text-green-500 transition">Terms</a>
+                <a href="#" class="hover:text-green-500 transition">Cookies</a>
+            </div>
+
+            <p>contact@parkingapp.com</p>
+        </div>
+
+    </div>
+</footer>
+
+</body>
+</html>
